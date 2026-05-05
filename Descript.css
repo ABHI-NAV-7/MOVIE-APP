@@ -1,0 +1,109 @@
+/* FULL PAGE BACKGROUND */
+.detail-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #020617, #0f172a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* MAIN CARD */
+.detail-card {
+  display: flex;
+  gap: 40px;
+  max-width: 1100px;
+  width: 100%;
+  background: #111827;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.8);
+}
+
+/* IMAGE */
+.detail-image {
+  width: 300px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.detail-image:hover {
+  transform: scale(1.05);
+}
+
+/* RIGHT SIDE CONTENT */
+.detail-content {
+  flex: 1;
+  color: white;
+}
+
+/* TITLE */
+.detail-content h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* META INFO */
+.meta {
+  font-size: 16px;
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+/* DESCRIPTION BOX */
+.description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #e5e7eb;
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 10px;
+  white-space: pre-line;
+}
+
+/* SCROLLBAR */
+.description::-webkit-scrollbar {
+  width: 6px;
+}
+
+.description::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 10px;
+}
+
+/* BUTTON (OPTIONAL) */
+.back-btn {
+  margin-top: 20px;
+  padding: 10px 18px;
+  background: #ef4444;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #dc2626;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .detail-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .detail-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .description {
+    max-height: none;
+  }
+}

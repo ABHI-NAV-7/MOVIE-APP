@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+
+
+
+.section-title {
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 36px;
+  font-weight: 600;
+
+  display: block;        
+  text-align: auto;   
+  margin: 10px auto 20px;   
+  width: fit-content;    
+}
+
+
+.search {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+
+.filters {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.filters button {
+  margin-right: 19px;
+  text-align: center;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 20px;
+  background: #1e293b;
+  color: #e0e2e8;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filters button:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+.filters .active {
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  color: white;
+  align-self: center;
+}
+
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 10fr));
+  gap: 20px;
+}
+
+
+.movie-card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #1e293b;
+  transition: transform 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.30);
+}
+
+
+.movie-card img {
+  width: 100%;
+  height: 300px; 
+  object-fit: cover;
+}
+
+.movie-title {
+  padding: 12px;
+  font-size: 14px;
+  text-align: center;   
+}
+
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #facc15;
+  color: black;
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 5px;
+}
+.search-bar {
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  margin: 10px auto 20px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background: #dadde3;
+  color: rgb(1, 11, 11);
+}
